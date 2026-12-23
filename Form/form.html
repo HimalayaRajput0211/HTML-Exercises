@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+
+<body>
+    <header>
+        <h1>HTML5 Form</h1>
+    </header>
+    <main>
+        <form action="/signup" method="post">
+            <p>
+                <label for="first_name">First Name:</label>
+                <input id="first_name" type="name" required autofocus minlength="2">
+            </p>
+            <p>
+                <label for="last_name">Last Name:</label>
+                <input id="last_name" type="name" required minlength="2">
+            </p>
+            <p>
+                <label for="email">Email ID:</label>
+                <input id="email" name="email" type="email" required>
+            </p>
+            <p>
+                <label for="password">Password:</label>
+                <input id="password" type="password" required minlength="8">
+            </p>
+            <p>
+                <label for="Website">Website:</label>
+                <input id="Website" type="url" required>
+            </p>
+            <p>
+                <label for="phone_number">Phone Number:</label>
+                <input id="phone_number" type="tel" required>
+            </p>
+            <p>
+                <label for="date_of_birth">Date of Birth:</label>
+                <input id="date_of_birth" type="date" required>
+            </p>
+            <button type="submit">Submit Data</button>
+        </form>
+    </main>
+</body>
+
+</html>
